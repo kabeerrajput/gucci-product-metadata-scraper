@@ -25,8 +25,6 @@ This repository contains a Python-based web scraper designed to extract product 
 
 - Selenium_Utils.py: A utility class with helper functions to simplify interactions with Selenium, such as waiting for elements and handling different browser actions.
 
-- Model.py: A Python file defining the data model (dictionary structure) for the product information, which serves as a blueprint for the scraped data.
-
 - gucci_products.json: An example output file containing a small sample of the scraped product data.
 
 ## Getting Started
